@@ -10,6 +10,12 @@
 > [!WARNING]
 > This is an early test build and it can crash the game. **Make a manual save first**, and do not save while you are controlling someone else.
 
+| You are the officer, your character waits beside you | At the police car |
+|---|---|
+| <a href="images/officer-and-you.jpg"><img src="images/officer-and-you.jpg" width="420" alt="Playing as an officer next to the story character"></a> | <a href="images/officer-trunk.jpg"><img src="images/officer-trunk.jpg" width="420" alt="Playing as an officer at the trunk of a police car"></a> |
+| **Shooting hoops** | **A security guard** |
+| <a href="images/officer-home.jpg"><img src="images/officer-home.jpg" width="420" alt="Playing as an officer shooting hoops"></a> | <a href="images/security.jpg"><img src="images/security.jpg" width="420" alt="Playing as a security guard"></a> |
+
 ## Controls
 
 | Buttons | What happens |
