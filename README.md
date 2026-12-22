@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Become the person standing next to you, then switch back.</strong><br>
-  A small PS5 payload for Miami story mode &middot; <code>PPSA01547 01.003.001</code>
+  A small PS5 payload for Miami story mode &middot; <code>PPSA01547</code> or <code>PPSA38500</code>, <code>01.003.001</code>
 </p>
 
 ---
@@ -48,7 +48,7 @@ PS5=<console ip> python3 -I send.py
 
 ## Tested
 
-PS5 firmware 13.60, game 01.003.001 (`PPSA01547`): switching, switching back and shooting while switched, together with [vi-lite](https://github.com/cippy-9/Miami-Patch).
+PS5 firmware 13.60, game 01.003.001 (`PPSA01547`): switching, switching back and shooting while switched, together with [vi-lite](https://github.com/cippy-9/Miami-Patch). It also attaches to the `PPSA38500` Title ID of 01.003.001, which has the same executable, and I confirmed that too.
 
 Switching back to a second story character has only been tested in the computer simulation, not on a console.
 

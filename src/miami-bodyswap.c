@@ -1,4 +1,4 @@
-/* vi-ped: test payload for GTA VI 01.003.001 (PPSA01547). Send it while the game is running with a save loaded.
+/* vi-ped: test payload for GTA VI 01.003.001 (PPSA01547 or PPSA38500, same executable). Send it while the game is running with a save loaded.
    It adds L3 + D-pad Up (become the nearest ped) and L3 + D-pad Down (back to the story character), then reports
    each try as a notification and in /data/vi-lite/ped.log. Closing the game removes it. */
 #include <stdarg.h>
@@ -16,7 +16,6 @@
 #include <ps5/kernel.h>
 #include "ped_addr.h"
 #include "ped_cave.h"
-#define TITLE "PPSA01547"
 typedef struct { char pad[45]; char msg[3075]; } notify_t;
 int sceKernelSendNotificationRequest(int, notify_t *, size_t, int);
 int sceKernelGetAppInfo(pid_t pid, void *info);
