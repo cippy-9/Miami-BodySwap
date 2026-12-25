@@ -48,7 +48,7 @@ PS5=<console ip> python3 -I send.py
 
 ## Tested
 
-PS5 firmware 13.60, game 01.003.001 (`PPSA01547`): switching, switching back and shooting while switched, together with [vi-lite](https://github.com/cippy-9/Miami-Patch). It also attaches to the `PPSA38500` Title ID of 01.003.001, which has the same executable, and I confirmed that too.
+PS5 firmware 13.60, game 01.003.001 (`PPSA01547`): switching, switching back and shooting while switched, together with [vi-lite](https://github.com/MochiKernel/Miami-Patch). It also attaches to the `PPSA38500` Title ID of 01.003.001, which has the same executable, and I confirmed that too.
 
 Switching back to a second story character has only been tested in the computer simulation, not on a console.
 
